@@ -12,12 +12,12 @@
     "lint:ts": "tsc --noEmit"
   },
   "dependencies": {
-    "moment": "^2.30.1"
+    "moment": "^2.31.0"
   },
   "devDependencies": {
-    "@lincy/eslint-config": "^7.2.0",
-    "@types/node": "^25.9.5",
-    "eslint": "^10.7.0",
+    "@lincy/eslint-config": "^8.0.1",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.14.0",
     "shelljs": "^0.10.0",
     "typescript": "^6.0.3"
   }
